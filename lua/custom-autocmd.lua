@@ -22,7 +22,7 @@ api.nvim_create_autocmd({ "TextYankPost" }, {
   pattern = "*",
   group = yank_group,
   callback = function()
-    vim.hl.on_yank { higroup = "YankColor", timeout = 300 }
+    vim.hl.hl_op { higroup = "YankColor", timeout = 300 }
   end,
 })
 
